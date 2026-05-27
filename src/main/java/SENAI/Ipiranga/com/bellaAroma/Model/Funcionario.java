@@ -27,6 +27,8 @@ public class Funcionario {
 	private String email;
 	private String nPedido;
 	private String status;
+	private String senha;
+	private String foto;
 	
 	@OneToMany(mappedBy = "funcionario", cascade = CascadeType.ALL)
 	@JsonIgnoreProperties("funcionario")
@@ -86,6 +88,18 @@ public class Funcionario {
 	public void setStatus(String status) {
 		this.status = status;
 	}
-	
+	public String getSenha() {
+		return senha;
+	}
+	public void setSenha(String senha) {
+		this.senha = senha;
+	}
+	public String getFoto() {
+		return foto;
+	}
+	public void setFoto(String foto) {
+		this.foto = foto;
+	}
+		
 	
 }

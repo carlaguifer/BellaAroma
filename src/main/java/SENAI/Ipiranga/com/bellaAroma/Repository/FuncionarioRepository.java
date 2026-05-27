@@ -12,7 +12,9 @@ import SENAI.Ipiranga.com.bellaAroma.Model.Funcionario;
 public interface FuncionarioRepository extends JpaRepository<Funcionario, Long>{
 public List<Funcionario> findAllByNomeContainingIgnorCase(String nome);
 public Optional<Funcionario> findById(Long IdFuncionario);
+public Optional<Funcionario> fundByusuario(String usuario);
 public Optional<Funcionario> findBynPedido(String nPedido);
 public Optional<Funcionario> findBystatus(String status);
+public Optional<Funcionario> findByFuncionario(String usuario);
 
 }
